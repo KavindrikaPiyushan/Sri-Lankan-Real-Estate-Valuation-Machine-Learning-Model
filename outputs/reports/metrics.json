@@ -1,0 +1,76 @@
+{
+    "best_params": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 5,
+        "min_child_weight": 1,
+        "n_estimators": 500,
+        "reg_alpha": 0.05,
+        "reg_lambda": 1.0,
+        "subsample": 0.8
+    },
+    "best_cv_rmse": 0.13496,
+    "cv_mean_rmse": 0.13509,
+    "cv_std_rmse": 0.00144,
+    "train_metrics": {
+        "RMSE_log": 0.11272,
+        "MAE_log": 0.08963,
+        "R2": 0.97733,
+        "MAPE": 0.55597,
+        "RMSE_LKR": 1696810.85149,
+        "MAE_LKR": 1214111.34696
+    },
+    "val_metrics": {
+        "RMSE_log": 0.13487,
+        "MAE_log": 0.10728,
+        "R2": 0.96618,
+        "MAPE": 0.66519,
+        "RMSE_LKR": 1986556.82488,
+        "MAE_LKR": 1447130.09375
+    },
+    "test_metrics": {
+        "RMSE_log": 0.13468,
+        "MAE_log": 0.10681,
+        "R2": 0.96733,
+        "MAPE": 0.66247,
+        "RMSE_LKR": 2042051.28346,
+        "MAE_LKR": 1447822.17983
+    },
+    "baseline_results": {
+        "Linear Regression": {
+            "RMSE": 0.30978,
+            "R2": 0.82157
+        },
+        "Decision Tree": {
+            "RMSE": 0.20144,
+            "R2": 0.92455
+        },
+        "Random Forest": {
+            "RMSE": 0.15191,
+            "R2": 0.95709
+        },
+        "GBR (sklearn)": {
+            "RMSE": 0.13924,
+            "R2": 0.96395
+        }
+    },
+    "feature_names": [
+        "perch",
+        "bedrooms",
+        "bathrooms",
+        "kitchen_area_sqft",
+        "parking_spots",
+        "has_garden",
+        "has_ac",
+        "floors",
+        "house_age",
+        "total_rooms",
+        "kitchen_per_room",
+        "perch_per_bedroom",
+        "luxury_score",
+        "district_enc",
+        "area_enc",
+        "water_supply_enc",
+        "electricity_enc"
+    ]
+}
